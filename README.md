@@ -6,7 +6,7 @@ An entry for make.fun's Rubik's Cube solver bounty. `main.ts` (Node 22, no depen
 - It keeps searching past the first solution for shorter ones. Each cube is searched in three orientations along the URF-DBL diagonal and as its inverse.
 - The search is limited by a fixed node budget split across the set, not by the clock, so every run gives the same output. It takes about 19 s on the 10 practice cubes.
 
-On the practice set it scores 711,462, against 585,405 for the house baseline.
+On the practice set it scores 736,744 (v2: symmetry-reduced FlipUDSlice x Twist phase-1 pruning), against 585,405 for the house baseline.
 
 Run locally: `MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts`
 
